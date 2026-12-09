@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 2 problems · 0 labs · 1 math · 0 intuition
+**4** solved · 2 problems · 0 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-08 | [solution](math/0013-solving-linear-systems) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-09 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 
 ---
 
